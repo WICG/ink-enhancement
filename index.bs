@@ -134,6 +134,8 @@ try {
     let presenter = await navigator.ink.requestPresenter({presentationArea: canvas});
 
     window.addEventListener('pointermove', function(event) {
+        if (event.pressure === 0) return;
+
         // Render all of the points that have come from the queue of events.
         let points = event.getCoalescedEvents();
 
@@ -150,5 +152,7 @@ try {
             diameter: event.pressure * 4
         });
     });
+} catch (error) {
+    console.error(error);
 }
 </pre>
