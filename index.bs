@@ -42,7 +42,7 @@ For example, consider an application that has rendered all ink strokes up to the
 
 <img alt="The full ink trail rendered by the application once it has processed all user input events." src="enhanced-ink-flow-3.png" width="700">
 
-<p>The Ink API provides the {{DelegatedInkTrailPresenter}} interface to expose the underlying operating system API to achieve this and keeps the extensibility open in order to support additonal presenters in the future.</p>
+<p>The Ink API provides the {{DelegatedInkTrailPresenter}} interface to expose the underlying operating system API to achieve this and keeps the extensibility open in order to support additional presenters in the future.</p>
 
 
 ## {{Ink}} interface ## {#ink-interface}
