@@ -19,7 +19,7 @@ Introduction {#intro}
 
 Achieving low latency is critical to a great inking experience on the web. Generally, inking on the web involves consuming {{PointerEvent}} events and rendering strokes to {{canvas}}, WebGL, or even SVG.
 
-While there are currently progressive enhancements available today, such as {{PointerEvent/getPredictedEvents()}} and Desyncronized canvas, none of these take advantage of system compositors provided by the operating system to achieve better latency. Operating system compositors typically introduce a frame of latency in order to compose all of the windows together. During this frame of latency, input may be delivered to an application but the application will not be able to update the rendered frame with this new input until the next frame. System compositors may have the ability to handle this input on behalf of the application and update the current frame accordingly. The purpose of the Ink API is to expose this functionality of the system compositor to web applications as a progressive enhancement option that can achieve latency parity with native applications on supported systems. It is not a replacement for the existing progressive ink enhancements already in existance, but provides another option.
+While there are currently progressive enhancements available today, such as {{PointerEvent/getPredictedEvents()}} and desynchronized canvas, none of these take advantage of system compositors provided by the operating system to achieve better latency. Operating system compositors typically introduce a frame of latency in order to compose all of the windows together. During this frame of latency, input may be delivered to an application but the application will not be able to update the rendered frame with this new input until the next frame. System compositors may have the ability to handle this input on behalf of the application and update the current frame accordingly. The purpose of the Ink API is to expose this functionality of the system compositor to web applications as a progressive enhancement option that can achieve latency parity with native applications on supported systems. It is not a replacement for the existing progressive ink enhancements already in existence, but provides another option.
 
 Scope {#scope}
 ==============
@@ -42,7 +42,7 @@ For example, consider an application that has rendered all ink strokes up to the
 
 <img alt="The full ink trail rendered by the application once it has processed all user input events." src="enhanced-ink-flow-3.png" width="700">
 
-<p>The Ink API provides the {{DelegatedInkTrailPresenter}} interface to expose the underlying operating system API to achieve this and keeps the extensibility open in order to support additonal presenters in the future.</p>
+<p>The Ink API provides the {{DelegatedInkTrailPresenter}} interface to expose the underlying operating system API to achieve this and keeps the extensibility open in order to support additional presenters in the future.</p>
 
 
 ## {{Ink}} interface ## {#ink-interface}
